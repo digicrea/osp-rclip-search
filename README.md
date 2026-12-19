@@ -44,6 +44,12 @@ The Search extension calls the `rclip-bridge-search` command registered by OSP R
 
 No photo files, metadata or Safelight catalogue records are changed by searching. RClip maintains its own local index.
 
+## Compatibility
+
+- **Safelight:** Version 3.2.12 or later.
+- **Native Runner:** Linux/POSIX source build.
+- **Windows and macOS:** Native binaries are not included. Support for these platforms has not yet been tested or verified !
+
 ## Tests
 
 ```bash
