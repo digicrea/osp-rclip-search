@@ -1,0 +1,18 @@
+{
+  "id": "osp.rclip-search",
+  "name": "OSP RClip Search",
+  "version": "1.0.0",
+  "description": "Search the Safelight Library by meaning using the local RClip engine.",
+  "author": "Marc (digicrea)",
+  "main": "index.js",
+  "categories": ["Library"],
+  "keywords": ["RClip", "semantic search", "photo search", "natural language", "local"],
+  "license": "MIT",
+  "homepage": "https://github.com/digicrea/osp-rclip-search",
+  "repository": "https://github.com/digicrea/osp-rclip-search",
+  "worksWith": ["digicrea/osp-rclip-bridge"],
+  "minAppVersion": "3.2.12",
+  "permissions": {
+    "commands": true
+  }
+}
